@@ -2,7 +2,7 @@
 
 IST 402 — Assignment 4 through Part 4.3. A **Vue 3 frontend, FastAPI backend, and SQLite database on localhost**, with live Yahoo data, candlesticks/volume, SMA crossovers, persistent simulated accounts, backtesting, and checked AI decisions, grounded chat, chart vision and live audio.
 
-**Part 4.3 verification status:** Gemini free-tier structured decisions, an automatic simulated buy/fill on a later Yahoo quote, grounded chat, actual chart interpretation and two-way provider audio have been observed. Automated checks are separate from live observations. The student's 30–60-second combined demonstration/process recording is still pending; see [verification notes](docs/part-4-3-verification.md).
+**Part 4.3 verification status:** Gemini free-tier structured decisions, an automatic simulated buy/fill on a later Yahoo quote, grounded chat, actual chart interpretation and two-way provider audio have been observed. Automated checks are separate from live observations. The student's [58.60-second combined demonstration/process video](evidence/part-4-3-student-demo.mp4) includes a real browser microphone question and Gemini spoken reply. See [video verification](evidence/part-4-3-video-verification.json) and [verification notes](docs/part-4-3-verification.md).
 
 [Submission report](report.md) · [Design/schema](docs/design.md) · [Verification](docs/verification.md) · [AI/tool disclosure](AI-USE.md) · [Curated process evidence](docs/evidence-log.md)
 
@@ -127,7 +127,7 @@ For opt-in **real AI provider** verification, `npm run ai:evidence` calls the lo
 
 ## Scope, disclosure, and limitations
 
-The full overview requires Vue, FastAPI, and SQLite. The earlier React/Express prototype was migrated when that requirement was supplied. [AI-USE.md](AI-USE.md) discloses the coding agent, known model information, tools and revised approaches. The [evidence log](docs/evidence-log.md) connects instructions, code, failures, tests, decisions, and uncertainty. Archived [Part 4.1](docs/reports/part-4-1.md) and [Part 4.2](docs/reports/part-4-2.md) reports preserve those submissions and their videos. The current [Part 4.3 report](report.md) must remain marked pending until the remaining verification and the student's new 30–60-second combined demo/process video are available.
+The full overview requires Vue, FastAPI, and SQLite. The earlier React/Express prototype was migrated when that requirement was supplied. [AI-USE.md](AI-USE.md) discloses the coding agent, known model information, tools and revised approaches. The [evidence log](docs/evidence-log.md) connects instructions, code, failures, tests, decisions, and uncertainty. Archived [Part 4.1](docs/reports/part-4-1.md) and [Part 4.2](docs/reports/part-4-2.md) reports preserve those submissions and their videos. The current [Part 4.3 report](report.md) links the verified implementation, supporting evidence and the student's 58.60-second combined demo/process recording. Canvas receives only `report.md`.
 
 Yahoo's public endpoints are unofficial and can change, delay data, or rate limit access. Quotes are not a complete trade tape. Candles use reported OHLCV instead of inferred minute volume from daily/rolling counters. Completeness means the minute had ended by the chart request start time; it is persisted with that fetched observation. A closed market's last bar can therefore complete without waiting for another bar. Outages do not invent finalizing snapshots, and later provider corrections remain possible. No exchange-session calendar is implemented.
 

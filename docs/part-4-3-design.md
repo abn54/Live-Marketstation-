@@ -76,3 +76,7 @@ The production path never inserts a mock decision to make a demonstration appear
 ## Large-history responsiveness
 
 The append-only observation/receipt logs permit exact incremental status totals. `MarketStore.stats` rebuilds once after opening and thereafter aggregates rows above saved IDs, retaining revisions/duplicates/superseded counts. An initial version rescanned the growing log for every pricing message and starved the event loop; the revised path preserves all records and reduces repeated status work. Receipt-first `CROSS JOIN` queries retain chronological cursor order without a full symbol-history sort. Regression tests compare totals through duplicates/revisions/out-of-order receipts and reopen. No record reset or retention policy was introduced.
+
+## Student demonstration evidence
+
+The December 3 [student-recorded video](../evidence/part-4-3-student-demo.mp4) now supplies an actual browser microphone question and Gemini spoken account reply, separately from the synthetic-input API probe. Its 58.60-second chronological edit revisits saved decision/account and chat/vision results while keeping the live voice exchange intact. [Media verification](../evidence/part-4-3-video-verification.json) records the source ranges and integrity checks. No application or SQLite schema change was needed for this documentation/media update.

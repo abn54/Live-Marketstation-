@@ -1,0 +1,66 @@
+{
+  "source": "https://psu.mediaspace.kaltura.com/media/t/1_j42jf1to",
+  "sourceDurationSeconds": 212.72,
+  "durationSeconds": 58.599979,
+  "sha256": "bc5125e4e8a9534c6a27ccfec1f155fae2f165bfe4b39eec1f846f37b48a462b",
+  "bytes": 2347943,
+  "narration": "Student's original narration and original Gemini spoken reply; no new speech generated",
+  "scenes": [
+    {
+      "sourceStartSeconds": 10.51,
+      "sourceEndSeconds": 24.0,
+      "clipStartSeconds": 0,
+      "shows": "Yahoo live chart, SMA inputs and model decision context"
+    },
+    {
+      "sourceStartSeconds": 32.67,
+      "sourceEndSeconds": 39.03,
+      "clipStartSeconds": 13.49,
+      "shows": "Narrated schema, identity, freshness and account execution checks"
+    },
+    {
+      "sourceStartSeconds": 45.59,
+      "sourceEndSeconds": 55.43,
+      "clipStartSeconds": 19.85,
+      "shows": "Saved checked buy explanation, green checks, simulated account and grounded chat panel"
+    },
+    {
+      "sourceStartSeconds": 77.81,
+      "sourceEndSeconds": 79.379,
+      "clipStartSeconds": 29.69,
+      "shows": "Grounded chatbot answer and explanation"
+    },
+    {
+      "sourceStartSeconds": 100.12,
+      "sourceEndSeconds": 103.22,
+      "clipStartSeconds": 31.259,
+      "shows": "Chart vision panel and saved actual-model interpretation"
+    },
+    {
+      "sourceStartSeconds": 145.65,
+      "sourceEndSeconds": 164.0,
+      "clipStartSeconds": 34.359,
+      "shows": "Uncut student microphone question and Gemini spoken account reply"
+    },
+    {
+      "sourceStartSeconds": 184.68,
+      "sourceEndSeconds": 190.5,
+      "clipStartSeconds": 52.709,
+      "shows": "Student explanation of quote execution / avoiding hindsight; saved backtest"
+    }
+  ],
+  "edits": "Seven chronological excerpts, original playback speed; browser chrome cropped; brief cut-edge audio fades and loudness normalization. No fabricated UI or replacement narration.",
+  "verification": {
+    "durationWithin30To60Seconds": true,
+    "fullAudioVideoDecode": true,
+    "codecs": "H.264 / AAC",
+    "resolution": "1512x860",
+    "studentMicrophoneAndProviderReplyPreserved": true
+  },
+  "boundaries": [
+    "The screen revisits the persisted November AI decision/fill and saved chat/vision responses; these are not new December trades.",
+    "The live voice conversation occurs in the student recording; a connected badge alone is not the evidence.",
+    "Source captions label all speech under the recording owner, including model output. Speaker roles were checked against the voice UI and question/reply content.",
+    "The short video is the combined demonstration/process screencast; detailed tests, failed approaches and limitations remain in the report and evidence log."
+  ]
+}
