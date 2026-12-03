@@ -2,7 +2,15 @@
 
 These are selected decision records, not a complete chat export. Prompt excerpts are from the assignment text/user instructions. Source observations, injected tests, and UI captures have different evidentiary roles. The final report pins all current links to the submitted implementation/evidence commit. The previous framework implementation is retained only in history.
 
-## Part 4.3 · Student recording and final report, December 3
+## Part 4.3 · Revised video after incomplete-cut feedback
+
+- **Intent/prompt.** “The video seems kind cut off and incomplete so fix it” and clarify the requirement.
+- **Observed problem.** The first 58.60-second edit passed duration/codec checks but joined partial explanations and omitted a natural closing. Technical decode success did not establish narrative completeness.
+- **Decision/artifacts.** The revised [59.80-second student clip](../evidence/part-4-3-student-demo.mp4) keeps complete selected speech, original speed, the entire microphone question/Gemini reply and a closing thank-you. Full application-frame pixels are retained; Pillow 11.3.0 renders clear editorial section labels over browser chrome. A short unrelated scrolling/filler transition is muted. No replacement narration, invented response or fabricated UI is introduced.
+- **Verification.** Source captions and the source silence interval around the final verification sentence guided phrase boundaries. Frames were reviewed across chart, decision/chat, vision, live voice, account/fill, verification and closing. Full audio/video decode passed; [updated metadata](../evidence/part-4-3-video-verification.json) records all source ranges, labels, muted segment, output hash, resolution and duration. The report is repinned to the revised artifact.
+- **Boundary.** The 30–60-second combined demo/process video shows required capabilities; detailed invalid-response/service/audio-failure tests and process evidence remain in the report/log. Earlier saved trading/interaction results and the live microphone exchange retain their distinct provenance. The original student recording is unchanged.
+
+## Part 4.3 · Initial student-video edit, December 3 (superseded above)
 
 - **Intent/prompt.** The student supplied their Kaltura recording and requested a complete `report.md`, asking that the recording be shortened to fit the requirement.
 - **Source/observation.** The public player was accessible without sign-in and reported about 3:33. Its original captions and video show live Yahoo data/SMAs, persisted checked AI decisions/account and chat/vision, and a real microphone question followed by Gemini's spoken account answer. Source captions assign all speech to the recording owner; speaker roles were distinguished by the actual question/reply and Live voice UI. Credentials and private media access parameters were excluded from public artifacts.
