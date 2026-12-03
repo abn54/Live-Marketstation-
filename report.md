@@ -6,6 +6,8 @@
 
 **[OPEN / DOWNLOAD THE REVISED DEMO VIDEO](https://raw.githubusercontent.com/abn54/Live-Marketstation-/773958730288ea3fac20af9e3f728819f47737de/evidence/part-4-3-student-demo.mp4)**
 
+The public MP4 requires no sign-in. Depending on the browser, it plays directly or downloads for playback in a video player. Anonymous download was verified on December 3, 2026 (HTTP 200; checksum matches the final clip).
+
 This is the single combined demonstration/process screencast. It preserves complete selected narration, the full live voice reply, original speed, the full application frame and a closing thank-you. Section labels guide the viewer; one filler transition is muted. [Video duration and integrity verification](https://github.com/abn54/Live-Marketstation-/blob/773958730288ea3fac20af9e3f728819f47737de/evidence/part-4-3-video-verification.json).
 
 - **Repository:** [abn54/Live-Marketstation-](https://github.com/abn54/Live-Marketstation-).
