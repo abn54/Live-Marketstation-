@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Assignment 4.3 — Demo video</title>
+  <style>
+    :root { color-scheme: dark; font-family: system-ui, sans-serif; background: #101713; color: #f0f5ed; }
+    body { max-width: 1050px; margin: 0 auto; padding: 28px 20px; }
+    h1 { font-size: clamp(1.45rem, 4vw, 2rem); margin-bottom: 8px; }
+    p { line-height: 1.55; color: #c6d3c1; }
+    video { display: block; width: 100%; aspect-ratio: 1512 / 982; background: #000; border: 1px solid #43563c; border-radius: 10px; }
+    .actions { display: flex; flex-wrap: wrap; gap: 12px; margin: 20px 0 8px; }
+    button, .download { font: inherit; font-weight: 650; border: 1px solid #c8ef9b; border-radius: 8px; padding: 12px 18px; cursor: pointer; }
+    button { background: #c8ef9b; color: #18210f; }
+    .download { color: #c8ef9b; text-decoration: none; }
+    a { color: #c8ef9b; }
+    :focus-visible { outline: 3px solid #9cd7ff; outline-offset: 4px; }
+    #status { min-height: 1.5em; }
+    footer { margin-top: 26px; font-size: .9rem; }
+  </style>
+</head>
+<body>
+  <h1>Assignment 4.3 — AI trading workstation demo</h1>
+  <p>59.8 seconds · Original student recording · All trading is simulated.<br>No sign-in required. Press Play below to watch with sound, or download the MP4.</p>
+  <video id="demo" controls playsinline preload="metadata" aria-label="Assignment 4.3 demonstration and process screencast">
+    <source src="./part-4-3-student-demo.mp4" type="video/mp4">
+    Your browser cannot play this video. Use the Download MP4 link below.
+  </video>
+  <div class="actions">
+    <button id="play" type="button">Play demo</button>
+    <a class="download" href="./part-4-3-student-demo.mp4" download="Assignment-4-Part-3-Demo.mp4">Download MP4</a>
+  </div>
+  <p id="status" role="status">Loading video…</p>
+  <footer>
+    <p>This is the complete 59.8-second edited submission clip. Saved decisions, chat and vision results are distinguished from the live microphone exchange in the report.</p>
+    <a href="https://github.com/abn54/Live-Marketstation-/blob/773958730288ea3fac20af9e3f728819f47737de/evidence/part-4-3-video-verification.json">Video provenance and integrity checks</a>
+  </footer>
+  <script>
+    const video = document.getElementById('demo');
+    const play = document.getElementById('play');
+    const status = document.getElementById('status');
+    video.addEventListener('loadedmetadata', () => { status.textContent = `Ready — ${video.duration.toFixed(1)} seconds. Press Play to watch with sound.`; });
+    video.addEventListener('play', () => { play.textContent = 'Pause demo'; status.textContent = 'Playing'; });
+    video.addEventListener('pause', () => { play.textContent = 'Play demo'; if (!video.ended) status.textContent = 'Paused'; });
+    video.addEventListener('ended', () => { play.textContent = 'Play again'; status.textContent = 'Finished — complete 59.8-second demo.'; });
+    video.addEventListener('error', () => { status.textContent = 'Playback is unavailable in this browser. Download the MP4 and open it in your video player.'; });
+    play.addEventListener('click', async () => {
+      if (!video.paused) { video.pause(); return; }
+      try { await video.play(); }
+      catch { status.textContent = 'Press the video’s native Play control, or use Download MP4.'; }
+    });
+  </script>
+</body>
+</html>
