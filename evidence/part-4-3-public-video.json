@@ -1,0 +1,35 @@
+{
+  "date": "2026-12-03",
+  "playerUrl": "https://abn54.github.io/Live-Marketstation-/part-4-3/7739587/",
+  "anonymousPlayerHttpStatus": 200,
+  "anonymousMediaHttpStatus": 200,
+  "mediaContentType": "video/mp4",
+  "durationSeconds": 59.8,
+  "bytes": 3462101,
+  "sha256": "fe4d68264144130933d509f962ecf740ff08eaf79ee4a2468c97b1ea0bf17f7d",
+  "publishedBranch": "codex/part-4-3-video",
+  "publishedCommit": "638324f81682ed5b75ea8813c3dd765616a43108",
+  "browserPlayback": {
+    "browser": "ChatGPT in-app browser",
+    "durationSeconds": 59.8,
+    "firstObservedPlayingTimeSeconds": 0.170682,
+    "laterObservedPlayingTimeSeconds": 14.268692,
+    "pausedWhilePlaying": false,
+    "muted": false,
+    "readyState": 4,
+    "videoWidth": 1512,
+    "videoHeight": 982,
+    "mediaError": null,
+    "visibleFrameReviewed": true
+  },
+  "browserDownload": {
+    "downloadControlClicked": true,
+    "bytes": 3462101,
+    "matchesFinalClipSha256": true
+  },
+  "boundaries": [
+    "This checks delivery of the unchanged student recording; it is not a new live-model or application test.",
+    "The earlier raw-file HTTP 200 check proved retrieval but did not establish browser playback.",
+    "The static publishing branch contains only the public player and already-public recording. The application remains loopback-only."
+  ]
+}

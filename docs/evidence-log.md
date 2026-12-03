@@ -1,5 +1,13 @@
 # Curated, redacted process evidence — Parts 4.1–4.3
 
+## December 3 · Public video player replaces raw-file link
+
+- **Intent/prompt excerpt:** “when i click on the link it takes me to blank browser”; the student had clarified that anyone with the link should be able to watch/download.
+- **Failed approach:** Anonymous HTTP 200 plus a matching checksum established MP4 retrieval, but Codex's earlier report implied playback without testing it. GitHub's file page also displayed only View raw rather than a video player.
+- **Decision/artifacts:** Keep the exact 59.80-second recording; add [native player source](../evidence/part-4-3-player.html), publish only the public player/recording on the separate `codex/part-4-3-video` GitHub Pages branch, and point the report to the [versioned viewing page](https://abn54.github.io/Live-Marketstation-/part-4-3/7739587/). No backend, configuration or database is published.
+- **Observation:** Anonymous HTML and MP4 returned HTTP 200; MP4 content type is `video/mp4`. Browser Play advanced from 0.17 to 14.27 seconds with no media error and a visible recorded chart frame. Clicking Download produced the complete 3,462,101-byte clip with the expected SHA-256. [Delivery evidence](../evidence/part-4-3-public-video.json).
+- **Uncertainty:** This verifies the unchanged recording's delivery in the observed browser, not new provider behavior or every possible browser. Native MP4 download remains available if another browser cannot play H.264/AAC.
+
 These are selected decision records, not a complete chat export. Prompt excerpts are from the assignment text/user instructions. Source observations, injected tests, and UI captures have different evidentiary roles. The final report pins all current links to the submitted implementation/evidence commit. The previous framework implementation is retained only in history.
 
 ## Part 4.3 · Revised video after incomplete-cut feedback
