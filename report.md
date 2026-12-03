@@ -2,10 +2,15 @@
 
 **AI-Assisted Automated Trading and Interaction** · abn54 · December 3, 2026
 
+## Final demonstration video — 59.80 seconds
+
+**[OPEN / DOWNLOAD THE REVISED DEMO VIDEO](https://raw.githubusercontent.com/abn54/Live-Marketstation-/773958730288ea3fac20af9e3f728819f47737de/evidence/part-4-3-student-demo.mp4)**
+
+This is the single combined demonstration/process screencast. It preserves complete selected narration, the full live voice reply, original speed, the full application frame and a closing thank-you. Section labels guide the viewer; one filler transition is muted. [Video duration and integrity verification](https://github.com/abn54/Live-Marketstation-/blob/773958730288ea3fac20af9e3f728819f47737de/evidence/part-4-3-video-verification.json).
+
 - **Repository:** [abn54/Live-Marketstation-](https://github.com/abn54/Live-Marketstation-).
 - **Tested implementation:** [1171d9d](https://github.com/abn54/Live-Marketstation-/commit/1171d9d9027cd8ec9833639161432c42ae1c40b7).
 - **Submitted source/evidence snapshot:** [7739587](https://github.com/abn54/Live-Marketstation-/commit/773958730288ea3fac20af9e3f728819f47737de). Application code is unchanged from the tested implementation; later commits add documentation/media. A following report-only commit pins this document to the revised source/evidence snapshot.
-- **Single combined demonstration/process video:** [Watch the student-recorded 59.80-second video](https://raw.githubusercontent.com/abn54/Live-Marketstation-/773958730288ea3fac20af9e3f728819f47737de/evidence/part-4-3-student-demo.mp4). The revised edit preserves complete selected narration, Gemini's full spoken reply, original speed, the full application frame and a closing thank-you. Section labels guide the viewer; one unrelated filler transition is muted. [Duration, edit ranges and integrity verification](https://github.com/abn54/Live-Marketstation-/blob/773958730288ea3fac20af9e3f728819f47737de/evidence/part-4-3-video-verification.json).
 
 ## Completed work and design
 
