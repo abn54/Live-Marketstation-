@@ -6,6 +6,8 @@ IST 402 — Assignment 4 through Part 4.3. A **Vue 3 frontend, FastAPI backend, 
 
 [Submission report](report.md) · [Design/schema](docs/design.md) · [Verification](docs/verification.md) · [AI/tool disclosure](AI-USE.md) · [Curated process evidence](docs/evidence-log.md)
 
+**December 5 presentation rehearsal:** all 92 tests, build and both verifiers passed. Fresh Yahoo/SQLite/WebSocket, Gemini decision/chat/image requests, automatic hold, browser voice startup/failure/recovery and a separately labeled synthetic-input live audio probe passed. A new frozen backtest is ready to explain. [Presentation readiness and limits](docs/presentation-readiness.md). The in-class demo is about four minutes and has no additional upload; private speaking notes are excluded from GitHub.
+
 ## Initialize and run
 
 Requires **Python >=3.12**, **Node >=24**, npm, and outbound HTTPS/WSS to Yahoo. Yahoo, SQLite, replay and the SMA simulations require no API key. AI features use a Google AI Studio Free tier project, with billing disabled, and a server-side Gemini key. Python's standard-library sqlite3 is the database driver; Python dependencies and frontend dependencies are separately locked.

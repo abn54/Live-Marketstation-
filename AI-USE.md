@@ -52,6 +52,8 @@ Codex used the browser to rehearse the recording flow after the student reported
 
 ## Evidence and redaction
 
+On December 5, Codex rehearsed the unchanged workstation for the in-class presentation using terminal checks, supported browser tools and independent read-only SQLite verification. Real decision/chat/image requests and a checked automatic hold were separate from the mocked AI verifier. An existing synthetic test question was reused for a fresh real Gemini audio probe; it was not student speech or replacement narration. The actual browser voice controller separately received a greeting and passed injected interruption/reconnect/End checks. No new student-spoken turn was claimed. Codex prepared the requested word-for-word speaking notes locally, excluded them from GitHub, and documented the losing backtest and time/availability limits in the [readiness record](docs/presentation-readiness.md). No implementation change, credential change or paid fallback was needed.
+
 [Curated evidence log](docs/evidence-log.md), [verification](docs/verification.md), and the report connect selected requirements/prompts to generated artifacts, checks, and decisions. Full chat exports, credentials, personal filesystem details, authentication data, and private third-party browser content are excluded. GitHub's existing commit identity and the requested public repository identify the submission; screenshots and recordings contain the local application and public market data.
 
 ## Student-recorded video preference

@@ -1,5 +1,13 @@
 # Curated, redacted process evidence — Parts 4.1–4.3
 
+## December 5 · In-class presentation readiness
+
+- **Intent/prompt:** “make sure the entire website is ready and works then create a small script” and identify what to show for the four-minute in-class presentation.
+- **Artifacts:** [Readiness explanation](presentation-readiness.md) and [curated checks](../evidence/presentation-readiness-2026-12-05.json). Speaking notes are local/ignored; no public script, replacement recording, new app design or submission-report rewrite was needed.
+- **Observation:** All 92 tests, build and both verifiers passed. Real Yahoo quote/candle WebSocket updates matched independently read SQLite records. Browser outage/recovery/replay, fresh Gemini hold/chat/actual-image requests, one automatic hold and pause, browser voice greeting/playback/failure/recovery/End, and a separately labeled synthetic-input two-way provider audio probe succeeded. The saved real-receipt backtest ended at $3,002.08 from $10,000 after fees.
+- **Decision:** Present a checked hold as a legitimate outcome and explain the losing backtest honestly. Prestart slow image interpretation and show its captured/saved context. A short browser selector wait expired while vision was still working; later observed completion established its actual outcome. Do not turn a test timeout into a claimed service failure or fabricate an immediate reply.
+- **Uncertainty:** Future service availability and classroom audio need another rehearsal. Browser setup/greeting and synthetic-input provider speech are distinct from a new student-spoken exchange. The prior student video remains separate genuine microphone evidence. Bot and microphone were off at the end; all stored records were preserved.
+
 ## December 3 · Public video player replaces raw-file link
 
 - **Intent/prompt excerpt:** “when i click on the link it takes me to blank browser”; the student had clarified that anyone with the link should be able to watch/download.

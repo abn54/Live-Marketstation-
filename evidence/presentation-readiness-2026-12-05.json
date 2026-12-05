@@ -1,0 +1,137 @@
+{
+  "checkedOn": "2026-12-05",
+  "purpose": "Readiness for the December 10 in-class presentation; no additional Canvas upload",
+  "applicationCodeUnchangedFrom": "1171d9d9027cd8ec9833639161432c42ae1c40b7",
+  "automated": {
+    "npm test": {
+      "passed": true,
+      "pythonTests": 83,
+      "voiceControllerAndDSPTests": 9
+    },
+    "npm run build": {
+      "passed": true
+    },
+    "npm run strategy:verify": {
+      "passed": true,
+      "source": "Genuine recorded Yahoo receipts in an isolated temporary database",
+      "endingEquity": 9909.38,
+      "fills": 5
+    },
+    "npm run ai:verify": {
+      "passed": true,
+      "source": "Mocked model and synthetic prices in memory; not live-provider success"
+    }
+  },
+  "market": {
+    "date": "2026-12-05",
+    "passed": true,
+    "evidence": "Actual Yahoo -> FastAPI WebSocket -> independent read-only SQLite match; no synthetic prices",
+    "samples": [
+      {
+        "kind": "quote",
+        "observationId": 973223,
+        "source": "yahoo-stream",
+        "sourceTime": 1796505675000,
+        "committedSQLiteMatch": true
+      },
+      {
+        "kind": "candle",
+        "observationId": 973225,
+        "source": "yahoo-chart",
+        "sourceTime": 1796505660000,
+        "committedSQLiteMatch": true
+      }
+    ]
+  },
+  "browser": {
+    "chartSMAsAndSourceAges": true,
+    "formingCandleExcluded": true,
+    "intentionalFeedOutageRetainedChart": true,
+    "feedRecoveredAfterNewPricingMessage": true,
+    "recordedReplayRestartAndPause": true,
+    "liveControlsDisabledDuringReplay": true,
+    "liveDecisionActivityId": 43,
+    "liveDecisionResult": "hold; no new order",
+    "liveChatActivityId": 44,
+    "actualChartImageActivityId": 45,
+    "automaticDecisionActivityId": 47,
+    "automaticDecisionResult": "hold; one attempt observed then bot paused",
+    "voiceStartupAndGreeting": true,
+    "streamedAudioPlayback": {
+      "currentTimeObservedSeconds": 15.477061,
+      "paused": false,
+      "muted": false,
+      "readyState": 4,
+      "mediaError": null
+    },
+    "injectedAudioFailureReleasedMicrophone": true,
+    "reconnectReachedLive": true,
+    "endReturnedIdle": true,
+    "newStudentSpokenExchangeClaimed": false
+  },
+  "liveAudioProbe": {
+    "date": "2026-12-05",
+    "kind": "actual provider with prerecorded synthetic test question; not student/browser microphone evidence",
+    "audio": {
+      "evidence": "live Gemini audio through FastAPI WebSocket; not browser-microphone evidence",
+      "inputOrigin": "Previously generated synthetic verification question; not student narration and not a browser microphone",
+      "requestedModel": "gemini-3.8-live",
+      "sessionId": 46,
+      "inputSeconds": 3.920875,
+      "outputSeconds": 13.59,
+      "outputSha256": "35c9af0631cae160552dcd8874c2d6f0862bb8b0a882c3940580138dfef54873",
+      "inputTranscript": "Explain my simulated account. Is any real money being traded?",
+      "outputTranscript": "Your account is entirely simulated, so no real money is being traded. You currently hold about 0.16 BTC-USD, showing an unrealized loss of $2,605.96.",
+      "greeting": [
+        {
+          "role": "assistant",
+          "text": "Hello, and welcome to the simulated trading workstation for BTC-USD."
+        }
+      ],
+      "elapsedSeconds": 25.17
+    },
+    "passed": true
+  },
+  "savedBacktest": {
+    "id": "4f22498cb0654fc994e5d3dd781e0146",
+    "config": {
+      "symbol": "BTC-USD",
+      "mode": "backtest",
+      "fast": 9,
+      "slow": 21,
+      "initialCash": 10000.0,
+      "feeBps": 10.0,
+      "slippageBps": 5.0
+    },
+    "summary": {
+      "cash": 150.3,
+      "quantity": "0.06582024",
+      "costBasis": 2855.69,
+      "realizedPnl": -6994.01,
+      "unrealizedPnl": -3.91,
+      "equity": 3002.08,
+      "fees": 3705.68,
+      "returnPercent": -69.9792,
+      "maxDrawdownPercent": 70.11917295826697,
+      "completedBars": 41593,
+      "signals": 837,
+      "fills": 665,
+      "markPrice": "43326.75"
+    },
+    "processedReceipts": 357558
+  },
+  "finalState": {
+    "serverHealthy": true,
+    "yahooPaused": false,
+    "aiAutoBotRunning": false,
+    "browserVoiceEnded": true,
+    "selectedSymbol": "BTC-USD",
+    "chartMode": "live"
+  },
+  "limits": [
+    "Checked on December 5; service availability and classroom audio must be rehearsed again before presenting.",
+    "Browser greeting/playback/reconnect and the synthetic-input two-way provider probe are distinct from a student-spoken exchange. The submitted December 3 student recording remains separate microphone evidence.",
+    "The saved backtest is a losing historical sample, not a forecast. Its account is separate from the AI bot account.",
+    "Speaking notes remain local and ignored, outside GitHub. No provider key or raw microphone audio is included."
+  ]
+}

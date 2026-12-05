@@ -4,6 +4,8 @@ November 24, 2026: **83 Python tests, 9 voice-controller/DSP tests, Vue typechec
 
 ## Repeatable checks
 
+All four required commands were rerun successfully on December 5 for the in-class presentation. Fresh browser/provider and independent WebSocket/SQLite observations, the losing backtest result, and synthetic-versus-microphone audio boundaries are recorded in [presentation readiness](presentation-readiness.md) and [curated results](../evidence/presentation-readiness-2026-12-05.json). The application code is unchanged; the submitted report/video retain their pinned evidence.
+
 Run `npm test`, `npm run build`, `npm run strategy:verify` and `npm run ai:verify` after the README's locked installs. Tests use temporary/in-memory SQLite and injected providers/browser APIs; they do not contact Yahoo/Gemini or change the working account. [Test output](../evidence/part-4-3-tests.txt) · [Build](../evidence/part-4-3-build.txt) · [Mocked end-to-end result](../evidence/part-4-3-mocked-verification.json)
 
 Python tests cover schema/identity/confidence, SMA agreement, hold/review, idempotency, subsequent-quote fills/accounting, source freshness/current-session availability, pause/revision/outage during a request, late historical quotes, once-per-candle automation, restart persistence/disarming, image/chat grounding, same-origin/input limits, redacted errors, free-tier confirmation/model restrictions, quota without fallback, bounded same-model 503 retry, Live image/question ordering, PCM bridge/transcripts, single voice session, malformed frames, failure and reconnect, and additive schema preservation. Append-only counter tests compare duplicates/revisions/superseded receipts through repeated reads and reopen.
